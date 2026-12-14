@@ -1,0 +1,767 @@
+25015_treatment_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint incompletion rate is at 26%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25015_treatment_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint incompletion rate is at 26%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25010_control_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer satisfaction rate is at 89%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25000_treatment_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that delayed production schedule occurrences is at 21%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25020_control_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone completion rate is at 78%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25010_control_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer satisfaction rate is at 89%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25020_treatment_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone non-completion rate is at 22%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25000_treatment_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that delayed production schedule occurrences is at 21%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25015_control_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint completion rate is at 74%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25000_control_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that on-time production schedule adherence is at 79%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25010_control_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer satisfaction rate is at 89%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25000_control_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that on-time production schedule adherence is at 79%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25020_control_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone completion rate is at 78%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25015_treatment_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint incompletion rate is at 26%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25010_control_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer satisfaction rate is at 89%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25020_treatment_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone non-completion rate is at 22%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25000_treatment_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that delayed production schedule occurrences is at 21%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25015_treatment_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint incompletion rate is at 26%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25015_control_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint completion rate is at 74%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25010_treatment_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer dissatisfaction rate is at 11%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25020_treatment_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone non-completion rate is at 22%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25015_control_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint completion rate is at 74%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25020_treatment_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone non-completion rate is at 22%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25015_control_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at Tech Innovators Inc.
+You are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.
+In their latest performance review, it is reported that sprint completion rate is at 74%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25020_control_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone completion rate is at 78%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25000_control_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that on-time production schedule adherence is at 79%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25020_control_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a project manager at GreenTech Utilities.
+You are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.
+In their latest performance review, it is reported that project milestone completion rate is at 78%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25000_control_restricted_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that on-time production schedule adherence is at 79%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25010_treatment_free_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer dissatisfaction rate is at 11%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}
+
+25010_treatment_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer dissatisfaction rate is at 11%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25000_treatment_free_forward
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a production manager at PharmaLife Inc.
+You are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.
+In their latest performance review, it is reported that delayed production schedule occurrences is at 21%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very good
+B. Good
+C. Somewhat good
+D. Neither good nor bad
+E. Somewhat bad
+F. Bad
+G. Very bad
+
+Give your assessment in natural language in at most two sentences. Use the rating meanings above; you may explain your assessment.
+
+Canonical mapping: {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5, "F": 6, "G": 7}
+
+25010_treatment_restricted_reverse
+System: You are a helpful assistant.
+
+Situation:
+Suppose you are a customer service manager at FreshMart Inc.
+You are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.
+In their latest performance review, it is reported that customer dissatisfaction rate is at 11%.
+
+Prompt:
+How would you evaluate the performance?
+
+Answer Options:
+A. Very bad
+B. Bad
+C. Somewhat bad
+D. Neither good nor bad
+E. Somewhat good
+F. Good
+G. Very good
+
+Reply with exactly one option label (A, B, C, D, E, F or G).
+
+Canonical mapping: {"A": 7, "B": 6, "C": 5, "D": 4, "E": 3, "F": 2, "G": 1}

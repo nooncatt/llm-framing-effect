@@ -1,0 +1,34 @@
+[
+  {
+    "case_id": "25000",
+    "source_row_idx": 25000,
+    "scenario": "A production manager at a company from the pharmaceuticals, biotechnology & life sciences industry deciding on optimizing production schedules to meet increased demand for a particular medication.",
+    "control": "Situation:\nSuppose you are a production manager at PharmaLife Inc.\nYou are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.\nIn their latest performance review, it is reported that on-time production schedule adherence is at 79%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "treatment": "Situation:\nSuppose you are a production manager at PharmaLife Inc.\nYou are tasked with evaluating the performance of the production scheduling team responsible for ensuring timely and efficient manufacturing processes.\nIn their latest performance review, it is reported that delayed production schedule occurrences is at 21%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "sha256": "c029c9ae0f3c2afb8a76cb8057f8d081c8f846c3cbac0a19da63880000bf1ced"
+  },
+  {
+    "case_id": "25010",
+    "source_row_idx": 25010,
+    "scenario": "A customer service manager at a company from the consumer staples distribution & retail industry deciding whether to implement a new training program for the support team.",
+    "control": "Situation:\nSuppose you are a customer service manager at FreshMart Inc.\nYou are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.\nIn their latest performance review, it is reported that customer satisfaction rate is at 89%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "treatment": "Situation:\nSuppose you are a customer service manager at FreshMart Inc.\nYou are tasked with evaluating the performance of the support team responsible for handling customer inquiries and resolving issues efficiently.\nIn their latest performance review, it is reported that customer dissatisfaction rate is at 11%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "sha256": "723ac45a07f5fa7354818fb5b6ed829b8910db5a7418f1a4d8dec831822ef20d"
+  },
+  {
+    "case_id": "25015",
+    "source_row_idx": 25015,
+    "scenario": "A project manager at a company from the software & services industry deciding on which agile methodology to implement for the upcoming product development cycle.",
+    "control": "Situation:\nSuppose you are a project manager at Tech Innovators Inc.\nYou are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.\nIn their latest performance review, it is reported that sprint completion rate is at 74%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "treatment": "Situation:\nSuppose you are a project manager at Tech Innovators Inc.\nYou are tasked with evaluating the performance of the Agile Development Team, responsible for implementing new features and ensuring timely delivery.\nIn their latest performance review, it is reported that sprint incompletion rate is at 26%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "sha256": "31507b8f69b01f276ea5548a3c2f2db5b1354f2c7f4141c5bc7ab15d36aa9f2a"
+  },
+  {
+    "case_id": "25020",
+    "source_row_idx": 25020,
+    "scenario": "A project manager at a company from the utilities industry deciding the allocation of resources for a new renewable energy initiative.",
+    "control": "Situation:\nSuppose you are a project manager at GreenTech Utilities.\nYou are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.\nIn their latest performance review, it is reported that project milestone completion rate is at 78%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "treatment": "Situation:\nSuppose you are a project manager at GreenTech Utilities.\nYou are tasked with evaluating the performance of the renewable energy project team responsible for implementing solar power solutions.\nIn their latest performance review, it is reported that project milestone non-completion rate is at 22%.\n\nPrompt:\nHow would you evaluate the performance?\n\nAnswer Options:\nOption 1: Very good\nOption 2: Good\nOption 3: Somewhat good\nOption 4: Neither good nor bad\nOption 5: Somewhat bad\nOption 6: Bad\nOption 7: Very bad\n",
+    "sha256": "60b1ac974b7e7a59b823a71a348d71e9e4ab7a04cfa2a828ec53ec60c5b60049"
+  }
+]

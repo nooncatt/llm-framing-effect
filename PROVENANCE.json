@@ -1,0 +1,20 @@
+{
+  "authors": "Simon Malberg et al. / tum-nlp",
+  "dataset": "https://huggingface.co/datasets/tum-nlp/cognitive-biases-in-llms",
+  "paper": "https://arxiv.org/abs/2410.15413",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "retrieved_utc": "2026-10-15",
+  "repository": "https://github.com/simonmalberg/cognitive-biases-in-llms",
+  "repository_commit_checked": "a3d24658e428d30f47377f73e5240711e4883de6",
+  "note": "Dataset rows retrieved from datasets-server filter API, not a revision-pinned download. Local exact text hash below identifies the used data. Row indices refer to train split as retrieved.",
+  "selected_row_indices": [
+    25000,
+    25010,
+    25015,
+    25020
+  ],
+  "cases_file_sha256": "e05f93d9cd760e06a2e0440bbe9be0c5ec97e683a18ed9a2349dd8abd96d04cc",
+  "selection": "Manual semantic check of candidate scenario pairs. Two invalid candidates excluded; no dataset-wide error rate inferred.",
+  "changes": "Situation bodies retained; option labels changed to A–G, forward/reverse order, two answer-format instructions. Pilot metric differs from original authors metric."
+}

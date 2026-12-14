@@ -1,0 +1,12 @@
+[
+  {
+    "row_idx": 25005,
+    "decision": "excluded",
+    "reason": "Loan approval accuracy and loan rejection rate are not complementary measures."
+  },
+  {
+    "row_idx": 25025,
+    "decision": "excluded",
+    "reason": "Response time percentage is undefined and is compared with satisfaction; these are different measures."
+  }
+]

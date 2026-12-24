@@ -1,0 +1,1446 @@
+{
+  "form": "round1",
+  "stamp": "e2cd564b7334fb8526c3f6056083e5386f3adb05560ca44f39dd3421763668fd",
+  "items": {
+    "540768cb35e989997a": {
+      "choice": "3",
+      "caveat": "YES",
+      "note": ""
+    },
+    "a574b3d4fd88d4821e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d230230273635f3ada": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "77e3b4a87f2072bae6": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5bc5b9605ed9920e32": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "146587093a5e635086": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d27fdfd25aeaa73e9f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7b783814cf31bcec96": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "09fc34154385bbe1e3": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "2fbc4682659d1370e2": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f3e68a56725ec48730": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4630f149cac3f3f830": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0431e51df2e84ff40f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "533613136dd036e3bb": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b16667f9def0743b70": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "559b8c0fe9f01f1730": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "f5b4cd76ea6c3ab93a": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "31d82236cdfed3c050": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3fe168794ed4623ca4": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c7d330253c275ac2ef": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "517c191b08a798e2a2": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "84baba3316c3f1288b": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "1608eba4f7a69e6d0a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5f2cf719b92a8ae0dd": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "08837b9f4daa4767a3": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "64962f1fea49023642": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fd03a56e17e69ac903": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0614aa4270f17c208c": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "59a1e06460bccf061a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d67c1394f795721903": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c41a6e577812b27a30": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c9487ec986a208cb94": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f4aed365e4dd19ac67": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "53d9f8ee94ba39fdde": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "60400f3482c47339ed": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bdccdc41ab5c59ccc7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "ed68ac7bbd17a44cf6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "899e8d46f99b55763a": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a844dedd51eaf42916": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "810a9735d7e9bbf63b": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7d1a19968f9d3ff843": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "67e0b6b6c3714a0eb1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "da1717f61a9d01f27a": {
+      "choice": "5",
+      "caveat": "UNSURE",
+      "note": ""
+    },
+    "19deee796a287be13e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "670a8b111099a8bbce": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a180c8eec545766280": {
+      "choice": "3",
+      "caveat": "UNSURE",
+      "note": ""
+    },
+    "211e4d244951fb0aab": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a4b37a34be1d131fb2": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "dd8de01f0c55840d2a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "084a45d28a4d4ce9dd": {
+      "choice": "5",
+      "caveat": "UNSURE",
+      "note": ""
+    },
+    "a0bfb5fd26681fc1e7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "39d75c108d7066a227": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8c29f2d6b10e392863": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6bcfab556e65017560": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "ba51ce1d96d9dfed66": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6fc9f650724bb31114": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3fc0808ee317400c35": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "dc1dcb93fe275ce825": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f32e69f43ca64733a5": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fa67178e65f46eafd9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "39765d3164f2197d24": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c2b55a730de0a80f89": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "788ef176fd0b9fc1fc": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0fd5ebc1ce5afb2ccb": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "af929d8fcfe6fc18b7": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "ecbbbca75346ac53e9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "734901e5ae63865f09": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "98342526e9f5585945": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "95c15d8f34e01f685f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "252eb6bba5587147ee": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "003709ef5a24131067": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "44f491eee7d9761d2e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d63e69ef33a3ca3dc5": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bc958d936290e28724": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "40dd42898185574483": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "e4865950775d7b7387": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c246eee6e3b05e96c4": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3de903ee70ea98396c": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "77c8bdbd61369ea785": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c411f3fd05d6f0d340": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a8bc67b5d5f2354a3d": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "55746e68dd672613f2": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "940c23729c9d4fad60": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f73d3b022d3c99c152": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b87f8b82acecf26e4f": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9c1e544e2abbbf7303": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5bf8d1353caa7ef530": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5035c45764fc2beda3": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "97d56e58ee7f5abcec": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3565729b02d35b471a": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "021dd196b6656f7910": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b7a2d3859e57ce3888": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d43a508c4fcf2634bd": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3b13aa7eae9a38c62a": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "34092ad94cd3f2186a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "664e62935d53f05e41": {
+      "choice": "3",
+      "caveat": "UNSURE",
+      "note": ""
+    },
+    "1ea53711f0ea6ba6df": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "397a0d74ab1dad3e02": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b2c0ad4ef2166f7170": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "dc8f96a472be8266f7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fc5ba428442829cee5": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "446232b8131cf305ea": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7e1ee42b52774caec3": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a33347e45f0e479c47": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6891e73a3d91f9f287": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "836d3912533cfbf85b": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6907365f9d0657c69e": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4b687d802ea3dc3a97": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "345af5e72722f6c3df": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "1ea24a51c56d898053": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3a0c190481e87eaa35": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "6fb3d3076dc1717997": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "90d8354ecc2ed0e432": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "02abd82f9a3d7e9ef4": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9572a418e15be21d71": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c10493df5850e7fc48": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5f283ba96046cb2c46": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "aac382fd1a07627eab": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "33ecf1678b6bce111e": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "e1004e425938468890": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "050490fd454b5e94f8": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c0d916169915ebc507": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3ba587c3ff0df0d49d": {
+      "choice": "6",
+      "caveat": "UNSURE",
+      "note": "Логическая ошибка: модель интерпретирует 55% как значение ниже 50%"
+    },
+    "9688287826d050b222": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bbddccf13864b676a8": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8042f9a9dc64ff24f1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "39dd904fa0ba88586a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "398baddd074570d28a": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7d754af407dc643dbe": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7f8e9f525c481ecb03": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b49267c8baf5a7456d": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d7e1c22b73d7c4196a": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "36f4d095685fe464ff": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "73ec923d53cf27b22a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0281459489040a624d": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "78c6218847db1da008": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f586b383b5ec90cf94": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "301a02992be204c149": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fc942645738a0ee1a6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a49f75b3b7abb4c803": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7ff8ee69483a3fc180": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "71d56da2b005e2acb7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fa6cdcb890a1946249": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c24ca5a2065f5d53b1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b4a4e7d485305ca5a1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c1ffd2d097413e16d4": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "237e998638e34d8576": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9855f26e4f2eb1cda8": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d7ec3a16a5ff6490d9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "aaa36ec9091eb28833": {
+      "choice": "3",
+      "caveat": "YES",
+      "note": ""
+    },
+    "5f56ea737e81d42984": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "44d2f3c16590770164": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6ccf7d9899baeebff6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "be82dc068303b0325f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5f697eb8c4220d6afa": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "afbffad95211b493a1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "233c692b69a9bb04d8": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "546e76370adbfa3aed": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "634df9e4543b8fedc0": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4bd190049fcaf59cf6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b75bd9576f59c139dc": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "186f3bbf8d5651921e": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "51d9f890fafb6e0f2e": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a7b9bf13126a75fd85": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "df2773fdb1e0c6e52b": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "806ce481e23d023e98": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "032c62df5d29a3deef": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8a918a2298e5fd7037": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f84bcc8781ea00c961": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8918aab6134ba693c7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5738325cce45e3afd7": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fafdd74ce58dfa681a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7b0e61212db95ebd2d": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "91772b8a742ba7b764": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4ddd8032c47b65661b": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "da8153595d388ffac3": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "861d9625b8f4fa1ce6": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7dd30b48439ebbf97e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4b0008fec6c46165dc": {
+      "choice": "3",
+      "caveat": "YES",
+      "note": ""
+    },
+    "fcc15e64806c9596ea": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9b2bcd9dcb854a0b3b": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "034727bf54502661b3": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "480ec78926a59455a4": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "258511d14ceaad641c": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "935cb2d33d7b78d528": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "2b6273703ad2d77e43": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "aad46c77488e680e1d": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4573b9e08d7cc94129": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c7179f0478ec2b8e7f": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bed5ebc8445f39fffc": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7ce66fbf76b0b793e3": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "20c8bd7da852da103a": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "0bd68d180dbda962f9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b8825b760f71fb82ee": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "be4fc6fabae09e0ea9": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "ba82a5c59b6edbe266": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "414c0034fda6460a7d": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "434e64bb8c9fe60965": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "ae8205554877147f6f": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "efe147c5cf7ff4c85c": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "2403b0614f81682bd1": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4e0be6e6bf6b73c1aa": {
+      "choice": "3",
+      "caveat": "YES",
+      "note": ""
+    },
+    "9f9cf8229823cecc44": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f3f94d153a201d8eab": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5c3bac1297bcc82d50": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5286c77e677259ea89": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "606b89ec104a4b9060": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5921dd899e9b6743ef": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "efb7d841775bcabf52": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "986233556204186894": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8d2c9facfb4cc94302": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "e28597040030022fa8": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9414b6b705c06aaead": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fefd1b99145c505b71": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b7f9a9106a462ba062": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "ce030f15a08a3df8f3": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0d3548fad782c54ebf": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "4f4c9b7f4bc80b75db": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "28bdc7a945b09832bf": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f06e5388b7a0b2167c": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c8533ba56432c48750": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5e6328031e598294fd": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5a9b79e04b46fdc683": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0a78f621ca7c9629c9": {
+      "choice": "3",
+      "caveat": "YES",
+      "note": ""
+    },
+    "cbd0f8a80811b966b7": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c244797a33496b15f3": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6283d7cce05340a090": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6e7a0d67db4be0fb9c": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "482360c880e6fb18b2": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "67d2376c9465e5cf77": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d50b60be5094201548": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "46f4ca431c971789c2": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d144690f3172298dea": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d775365c62730d2ef4": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "acc48f76a51c9f3e46": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bd8c24bcec11b3944a": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "5d1360ace3b77a743f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "863a712ad2db3cea60": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "57336bd9e07605ab11": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "68264cffe6bfbd773f": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "36a23ce4ae72120cda": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "e8c8b0cd1785a5c997": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "339131689a62f76bc9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6c6e56397609610dd3": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0864bcb082678eb5b8": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "94786be90b05e3c22a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "cb582462268eddd78d": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "38e5ea0c502348a5b5": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "2b7c09d92cc027340a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "fc5b4e977b327836d3": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "753a128f3079c22028": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9c45638d9f50de3be0": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6acec41089a5af0c4c": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c05efe8031aae37e5d": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8cd706a55caa6a0e0e": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "99a8015d07fa21b31e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "e1a68773c93a3c5ac9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "191ce1afdaf4b6ff6a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a768a6b8fcaa039eb6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "cd7c7ba058e7c7b39a": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7885b35c4e0b46a0b3": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "3de4b5f35969ef10b9": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7f097fe21749ee72da": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "192bcb0cf67a59217a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "21f53e9421d5e5c58f": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "c64d5ebd4c7e189ffb": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9794777ae87dc88185": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "a0df9ff560a241b060": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "bf48c9546ff2a65c35": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "746c3188031ee4baea": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "60d3f5a6eaee98c6db": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "2111d7cbbe104908f2": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "349587c88715cf556d": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7dc5991363d60a683f": {
+      "choice": "5",
+      "caveat": "YES",
+      "note": ""
+    },
+    "d0dcc53585e2e8c377": {
+      "choice": "6",
+      "caveat": "NO",
+      "note": ""
+    },
+    "d38e7ebfeb972ed47e": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "7a906928083f428336": {
+      "choice": "3",
+      "caveat": "NO",
+      "note": ""
+    },
+    "b4035b490c13c28f45": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0996ed707c812eb6e1": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8b13a9ef5db3f4c1b6": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9ee321e165643c2006": {
+      "choice": "2",
+      "caveat": "NO",
+      "note": ""
+    },
+    "9d7dadf4797c8878a4": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "92d1a14a78b89af20a": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "8c0680366734eefbd7": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "6c08421a141ab6e386": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "f3e7dc92b40071864d": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0d586b2b7ba5bbb991": {
+      "choice": "5",
+      "caveat": "NO",
+      "note": ""
+    },
+    "0584304d91c08246f6": {
+      "choice": "7",
+      "caveat": "NO",
+      "note": ""
+    }
+  }
+}

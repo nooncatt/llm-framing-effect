@@ -1,6 +1,4 @@
-"""Small framing procedure check. Python 3.9+
-No model results are bundled
-"""
+"""Запросы к локальной модели и исходные правила технического пилота"""
 import csv
 import hashlib
 import json

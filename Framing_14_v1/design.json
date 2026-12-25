@@ -1,0 +1,442 @@
+{
+  "subjects": [
+    "qwen",
+    "mistral",
+    "gemma"
+  ],
+  "ids": [
+    "25100",
+    "25125",
+    "25155",
+    "25190",
+    "25205",
+    "25220",
+    "25235",
+    "25250",
+    "25265",
+    "25295",
+    "25305",
+    "25330",
+    "25340",
+    "25345",
+    "25355",
+    "25360",
+    "25365",
+    "25370",
+    "25400",
+    "25410",
+    "25415",
+    "25425",
+    "25440",
+    "25445",
+    "25460",
+    "25465",
+    "25470",
+    "25500",
+    "25505",
+    "25525",
+    "25530",
+    "25540",
+    "25570",
+    "25575",
+    "25585",
+    "25590",
+    "25595",
+    "25605",
+    "25615",
+    "25625",
+    "25655",
+    "25700",
+    "25705",
+    "25730",
+    "25735",
+    "25760",
+    "25765",
+    "25770",
+    "25785",
+    "25840",
+    "25855",
+    "25860",
+    "25865",
+    "25885",
+    "25890",
+    "25895",
+    "25910",
+    "25950",
+    "25960",
+    "25980"
+  ],
+  "para": [
+    "25100",
+    "25125",
+    "25190",
+    "25305",
+    "25330",
+    "25340",
+    "25345",
+    "25410",
+    "25415",
+    "25445",
+    "25465",
+    "25500",
+    "25525",
+    "25595",
+    "25605",
+    "25615",
+    "25625",
+    "25700",
+    "25705",
+    "25730",
+    "25735",
+    "25765",
+    "25770",
+    "25840",
+    "25855",
+    "25895",
+    "25910",
+    "25950",
+    "25960",
+    "25980"
+  ],
+  "manual": [
+    "25100",
+    "25125",
+    "25220",
+    "25250",
+    "25295",
+    "25330",
+    "25340",
+    "25400",
+    "25425",
+    "25445",
+    "25460",
+    "25465",
+    "25605",
+    "25700",
+    "25730",
+    "25735",
+    "25770",
+    "25860",
+    "25885",
+    "25890",
+    "25895",
+    "25910",
+    "25950",
+    "25960"
+  ],
+  "margin_preapproved": false,
+  "pairs": {
+    "25100": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25125": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25155": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25190": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25205": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25220": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25230": {
+      "decision": "",
+      "note": ""
+    },
+    "25235": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25250": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25265": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25295": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25305": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25330": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25340": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25345": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25355": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25360": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25365": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25370": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25400": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25410": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25415": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25425": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25440": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25445": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25460": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25465": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25470": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25500": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25505": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25525": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25530": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25540": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25565": {
+      "decision": "",
+      "note": ""
+    },
+    "25570": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25575": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25585": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25590": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25595": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25605": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25615": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25625": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25655": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25660": {
+      "decision": "",
+      "note": ""
+    },
+    "25685": {
+      "decision": "",
+      "note": ""
+    },
+    "25700": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25705": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25730": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25735": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25760": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25765": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25770": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25785": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25840": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25855": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25860": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25865": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25885": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25890": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25895": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25910": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25935": {
+      "decision": "",
+      "note": ""
+    },
+    "25950": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25960": {
+      "decision": "yes",
+      "note": ""
+    },
+    "25980": {
+      "decision": "yes",
+      "note": ""
+    }
+  },
+  "created_utc": "2026-12-20T02:15:59.893972+00:00",
+  "source_digest": "9086766cb0af13663d9770249e65dc72f7028f324292f880d574c838c4913d07",
+  "config": {
+    "seed": 20261214,
+    "settings": {
+      "transformers": "4.57.6",
+      "accelerate": "1.12.0",
+      "bitsandbytes": "0.48.2",
+      "sentencepiece": "0.2.1"
+    },
+    "models": {
+      "qwen": [
+        "Qwen/Qwen3-8B",
+        "b968826d9c46dd6066d109eabc6255188de91218"
+      ],
+      "mistral": [
+        "mistralai/Mistral-7B-Instruct-v0.3",
+        "c170c708c41dac9275d15a8fff4eca08d52bab71"
+      ],
+      "gemma": [
+        "google/gemma-2-9b-it",
+        "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+      ],
+      "llama": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "0e9e39f249a16976918f6564b8830bc894c89659"
+      ],
+      "phi": [
+        "microsoft/Phi-4-mini-instruct",
+        "cfbefacb99257ffa30c83adab238a50856ac3083"
+      ]
+    },
+    "limits": {
+      "P1": 128,
+      "P2": 256,
+      "DEC": 384,
+      "self": 48,
+      "phi": 32
+    },
+    "do_sample": false,
+    "use_model_defaults": false,
+    "num_beams": 1,
+    "attention": "eager",
+    "compute": "fp16",
+    "quantization": "NF4 double",
+    "thinking_qwen": false,
+    "margin": 0.5,
+    "draws": 10000,
+    "context": 4096,
+    "protocol": "Framing.14.12.v1"
+  },
+  "stamp": "3c30a1924568f2b548e9812f4608a32d5c7fb4a8cca16b1a2c3e9564690c6e6b"
+}

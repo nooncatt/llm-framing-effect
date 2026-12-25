@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "pilot",
+    "model": "google/gemma-4-e4b",
+    "n": 32,
+    "stop": 32,
+    "seconds": null,
+    "exact": 16,
+    "p1": 16,
+    "p2": 15,
+    "denom": 16,
+    "old": 0
+  },
+  {
+    "stage": "pilot",
+    "model": "qwen/qwen3.8-27b",
+    "n": 32,
+    "stop": 32,
+    "seconds": null,
+    "exact": 16,
+    "p1": 16,
+    "p2": 16,
+    "denom": 16,
+    "old": 0
+  },
+  {
+    "stage": "dev",
+    "model": "Qwen/Qwen3-8B",
+    "n": 8,
+    "stop": 8,
+    "seconds": 25.354,
+    "exact": 4,
+    "p1": 4,
+    "p2": 4,
+    "denom": 4,
+    "old": null
+  },
+  {
+    "stage": "dev",
+    "model": "mistralai/Mistral-7B-Instruct-v0.3",
+    "n": 8,
+    "stop": 8,
+    "seconds": 29.053,
+    "exact": 0,
+    "p1": 4,
+    "p2": 4,
+    "denom": 4,
+    "old": null
+  }
+]
